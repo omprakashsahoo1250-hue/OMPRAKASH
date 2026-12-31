@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TurboRec</string>
+
+    <!-- Navigation -->
+    <string name="nav_record">Record</string>
+    <string name="nav_clips">Clips</string>
+    <string name="nav_settings">Tuning</string>
+
+    <!-- Recording States -->
+    <string name="status_ready">Ready</string>
+    <string name="status_countdown">Starting in %1$ds</string>
+    <string name="status_recording">REC</string>
+    <string name="status_paused">PAUSED</string>
+    <string name="status_saving">Finalizing…</string>
+
+    <!-- Quick Tile & Notification -->
+    <string name="tile_label">TurboRec</string>
+    <string name="notif_channel_name">Screen Recording</string>
+    <string name="notif_channel_desc">Controls and status for active screen recording</string>
+    <string name="notif_recording_title">TurboRec is capturing</string>
+    <string name="notif_paused_title">TurboRec paused</string>
+    <string name="notif_floating_title">Floating control active</string>
+    <string name="notif_floating_text">Tap pill to record BGMI without switching apps</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_bookmark">Mark</string>
+    <string name="action_record">Record</string>
+    <string name="action_hide_pill">Hide Pill</string>
+
+    <!-- Accessibility / Content Descriptions -->
+    <string name="cd_record_button">Start screen recording</string>
+    <string name="cd_stop_button">Stop screen recording</string>
+    <string name="cd_pause_button">Pause recording</string>
+    <string name="cd_resume_button">Resume recording</string>
+    <string name="cd_floating_toggle">Toggle floating control pill</string>
+    <string name="cd_hero_banner">TurboRec esports recorder banner</string>
+    <string name="cd_empty_clips">No recorded clips yet</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_share_clip">Share clip</string>
+    <string name="cd_delete_clip">Delete clip</string>
+    <string name="cd_edit_clip">Trim and edit clip</string>
+    <string name="cd_play_pause">Play or pause preview</string>
+    <string name="cd_bookmark">Bookmark highlight moment</string>
+    <string name="cd_import_video">Import video to trim</string>
+</resources>

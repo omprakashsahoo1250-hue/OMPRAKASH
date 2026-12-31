@@ -1,0 +1,6 @@
+{
+  "name": "TurboRec",
+  "description": "Ultra-lightweight esports screen recorder built for BGMI, Realme Narzo 70 Turbo, and 6GB RAM phones with internal audio + mic mixing, stealth floating pill, gesture shortcuts, and instant lossless video trimming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
